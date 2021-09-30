@@ -1,3 +1,3 @@
-- [Home](HomePage)
-- [Assignment Submission Guidelines]()
-- [Evaluation Criteria]()
+- [Home](Home)
+- [Assignment Submission Guidelines](Assignment Submission Guidelines)
+- [Evaluation Criteria](Evaluation Criteria)
