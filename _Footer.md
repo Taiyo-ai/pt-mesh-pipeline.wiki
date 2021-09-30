@@ -1,0 +1,1 @@
+Copyright © 2021 Taiyō.ai Inc.
