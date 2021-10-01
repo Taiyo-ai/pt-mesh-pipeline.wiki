@@ -38,7 +38,14 @@ if __name__ == "__main__":
     obj = MyClass(config = config)
     obj.run()
 ```
+### Notes:
 > The class can have other helper functions if required
+
+### Script formatting and linting:
+> Use black formatter
+
+> Use flake8 linter 
+- A `settings.json` is given in .vscode directory
 
 ## Submitting the generated data:
 - The data can be submitted in one of the formats - `CSV` or `JSON`
