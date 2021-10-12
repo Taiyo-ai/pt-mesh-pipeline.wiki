@@ -55,7 +55,8 @@ if __name__ == "__main__":
 
 ## Submitting all the deliverables:
 - Push the relative scripts to your branch
-- When done working with the data product create a PULL request to the head repository from your branch 
+- When done working with the data product create a PULL request to the head repository from your branch
+   - Name of PULL request: `{your_name}-{data_product_name}-{final_deadline}`
 
 ## Evaluation
 - The assignment will be evaluated based upon the following [criteria](Evaluation-Criteria)
