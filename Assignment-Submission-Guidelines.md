@@ -58,5 +58,8 @@ if __name__ == "__main__":
 - When done working with the data product create a PULL request to the head repository from your branch
    - Name of PULL request: `{your_name}-{data_product_name}-{final_deadline}`
 
+> The **PULL REQUEST** from your fork repo's branch to root repository can be created at the beginning of the trial period so that daily progress and commits can be tracked.
+> It is also beneficial as you can ask questions or clarify doubts while working via the comments section in your respective *PULL REQUEST*s ticket.
+
 ## Evaluation
 - The assignment will be evaluated based upon the following [criteria](Evaluation-Criteria)
