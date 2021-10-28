@@ -59,6 +59,7 @@ if __name__ == "__main__":
    - Name of PULL request: `{your_name}-{data_product_name}-{final_deadline}`
 
 > The **PULL REQUEST** from your fork repo's branch to root repository can be created at the beginning of the trial period so that daily progress and commits can be tracked.
+
 > It is also beneficial as you can ask questions or clarify doubts while working via the comments section in your respective *PULL REQUEST*s ticket.
 
 ## Evaluation
