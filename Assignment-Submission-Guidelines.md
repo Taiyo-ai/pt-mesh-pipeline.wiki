@@ -64,7 +64,7 @@ if __name__ == "__main__":
 ## Submitting the generated data:
 - The data can be submitted in one of the formats - `CSV` or `JSON`
 - The intermediate and final standardized data can be submitted in the following manner
-    - Create a data directory outside of the root folder for the data product and push the data there
+    - Create a _**data**_ directory outside of the root folder for the data product and push the data there
     - Use Git LFS(Git large file storage) to commit those files
 
 ## Submitting all the deliverables:
