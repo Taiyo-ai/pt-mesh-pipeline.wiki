@@ -34,7 +34,21 @@ class MyClass:
 
 
 if __name__ == "__main__":
-    config = {}
+    # Example configuration dictionary
+    config = {
+        # class specific configuration
+        "webdriver_path": "path_to_webdriver",
+        "PROCESSES": 15,      
+
+        # path configurations
+        "path_config": {
+            "meta_data_path": "rel_path",
+            "raw_data_path": "rel_path",
+            "cleaned_data_path": "rel_path",
+            "geocoded_data_path": "rel_path",
+            "standardized_data_path": "rel_path",
+        }
+    }
     obj = MyClass(config = config)
     obj.run()
 ```
